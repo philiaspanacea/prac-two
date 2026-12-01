@@ -92,12 +92,23 @@ function random(){
     
 }
 
-
 opp.addEventListener("click", ()=>{ // <-- Needs to be random
     // msg.innerHTML = (message.Piplup.msg);
     // loadMine();
     random();
 
+});
+
+drpdn.addEventListener("click", ()=>{
+    if (drpdn.value = "all"){
+
+    }
+
+    if (drpdn.value = "water"){
+    }
+
+    if (drpdn.value = "fire"){
+    }
 });
 
 clb.addEventListener("click", ()=>{

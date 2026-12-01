@@ -1,13 +1,13 @@
 * {
     margin: 0 auto;
-};
+}
 
 #wrapper {
     background-color: antiquewhite;
     height: 500px;
     display: flex;
     flex-direction: column;
-};
+}
 
 #head {
     background-color: rgb(172, 63, 63);
@@ -16,7 +16,7 @@
     align-items: center;
     justify-content: center;
     font-size: 25px;
-};
+}
 
 #select {
     display: flex;
@@ -24,7 +24,7 @@
     height: 50px;
     align-items: center;
     gap: 10px;
-};
+}
 
 #deck {
     color: rgb(49, 49, 134);
@@ -33,4 +33,4 @@
     width: 350px;
     height: 50px;
     align-items: center;
-};
+}

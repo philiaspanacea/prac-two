@@ -59,35 +59,35 @@ function loadAll(){
 
 loadAll();
 
-// function loadMine(){
-//     mine.innerHTML ="";
+function loadMine(){
+    mine.innerHTML ="";
     
-//     pokemon.forEach(itm => {
-//         const ele = document.createElement("div");
-//         const nameEle = document.createElement("h2");
-//         const typeEle = document.createElement("p");
-//         const rarityEle = document.createElement("h3");
-//         const costEle = document.createElement("p");
-//         nameEle.innerHTML = itm.name;
-//         typeEle.innerHTML = itm.type;
-//         rarityEle.innerHTML = itm.rarity;
-//         costEle.innerHTML = itm.cost;
+    pokemon.forEach(itm => {
+        const ele = document.createElement("div");
+        const nameEle = document.createElement("h2");
+        const typeEle = document.createElement("p");
+        const rarityEle = document.createElement("h3");
+        const costEle = document.createElement("p");
+        nameEle.innerHTML = itm.name;
+        typeEle.innerHTML = itm.type;
+        rarityEle.innerHTML = itm.rarity;
+        costEle.innerHTML = itm.cost;
 
-//         ele.appendChild(nameEle);
-//         ele.appendChild(typeEle);
-//         ele.appendChild(rarityEle);
-//         ele.appendChild(costEle);
-//         mine.appendChild(ele);
-//         // ele.style.backgroundColor = "red" <-- use instead for individual types
-//     })
-// };
+        ele.appendChild(nameEle);
+        ele.appendChild(typeEle);
+        ele.appendChild(rarityEle);
+        ele.appendChild(costEle);
+        mine.appendChild(ele);
+        // ele.style.backgroundColor = "red" <-- use instead for individual types
+    })
+};
+
+loadMine();
 
 function random(){
     let i = Math.floor(Math.random() * pokemon.length);
     let result = pokemon[i];
     msg.innerHTML = JSON.stringify(result.msg);
-    mine.innerHTML = JSON.stringify(result.name);
-
     console.log(result)
     
 }

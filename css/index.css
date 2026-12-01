@@ -44,8 +44,8 @@
 
 #cards div {
     background-color: rgb(153, 158, 158);
-    width: 100px;
-    height: 100px;
+    width: 120px;
+    height: 120px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -63,8 +63,8 @@
 
 #mine div {
     background-color: rgb(153, 158, 158);
-    width: 100px;
-    height: 100px;
+    width: 120px;
+    height: 120px;
     display: flex;
     flex-direction: column;
     justify-content: center;

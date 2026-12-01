@@ -10,24 +10,27 @@ const msg = document.querySelector("#msg")
 
 const pokemon = [
     {
-        name: "piplup",
+        name: "Piplup",
         type: "water",
         rarity: "common",
         msg: "It's Piplup!",
-        cost: 5,
+        cost: 5
     },
     {
-        name: "ho-oh",
+        name: "Ho-oh",
         type: "fire",
         rarity: "legendary",
         msg: "LEGENDARY! It's Ho-Oh!",
         cost: 80
     },
+    {
+        name: "Oshawott",
+        type: "water",
+        rarity: "common",
+        msg: "It's Oshawott!",
+        cost: 5
+    },
 ]
-
-const message = {
-    Piplup: {type: "water", msg: "It's Piplup!"}
-}
 
 function clearBinder(){
     mine.innerHTML = "";

@@ -3,7 +3,6 @@
 }
 
 #wrapper {
-    background-color: antiquewhite;
     height: 500px;
     display: flex;
     flex-direction: column;
@@ -27,10 +26,48 @@
 }
 
 #deck {
-    color: rgb(49, 49, 134);
     display: flex;
     flex-direction: column;
-    width: 350px;
+    width: 800px;
     height: 50px;
     align-items: center;
+    margin-top: 10px;
+}
+
+#cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    margin: 20px;
+}
+
+#cards div {
+    background-color: rgb(153, 158, 158);
+    width: 100px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10%;
+}
+
+#mine {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    margin: 20px;
+}
+
+#mine div {
+    background-color: rgb(153, 158, 158);
+    width: 100px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10%;
 }

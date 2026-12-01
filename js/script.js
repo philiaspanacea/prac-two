@@ -1,1 +1,105 @@
 console.log ("Hello World!");
+
+const drpdn = document.querySelector("#drpdn");
+const open = document.querySelector("#opp");
+const clear = document.querySelector("#clb");
+const cards = document.querySelector("#cards");
+const mine = document.querySelector("#mine");
+const wrapper = document.querySelector("#wrapper");
+const msg = document.querySelector("#msg")
+
+const pokemon = [
+    {
+        name: "piplup",
+        type: "water",
+        rarity: "common",
+        msg: "It's Piplup!",
+        cost: 5,
+    },
+    {
+        name: "ho-oh",
+        type: "fire",
+        rarity: "legendary",
+        msg: "LEGENDARY! It's Ho-Oh!",
+        cost: 80
+    },
+]
+
+const message = {
+    Piplup: {type: "water", msg: "It's Piplup!"}
+}
+
+function clearBinder(){
+    mine.innerHTML = "";
+};
+
+function loadAll(){
+
+    cards.innerHTML = "";
+
+    pokemon.forEach(itm => {
+        const ele = document.createElement("div");
+        const nameEle = document.createElement("h2");
+        const typeEle = document.createElement("p");
+        const rarityEle = document.createElement("h3");
+        const costEle = document.createElement("p");
+        nameEle.innerHTML = itm.name;
+        typeEle.innerHTML = itm.type;
+        rarityEle.innerHTML = itm.rarity;
+        costEle.innerHTML = itm.cost;
+
+        ele.appendChild(nameEle);
+        ele.appendChild(typeEle);
+        ele.appendChild(rarityEle);
+        ele.appendChild(costEle);
+        cards.appendChild(ele);
+        // ele.style.backgroundColor = "red" <-- use instead for individual types
+    })
+}
+
+loadAll();
+
+// function loadMine(){
+//     mine.innerHTML ="";
+    
+//     pokemon.forEach(itm => {
+//         const ele = document.createElement("div");
+//         const nameEle = document.createElement("h2");
+//         const typeEle = document.createElement("p");
+//         const rarityEle = document.createElement("h3");
+//         const costEle = document.createElement("p");
+//         nameEle.innerHTML = itm.name;
+//         typeEle.innerHTML = itm.type;
+//         rarityEle.innerHTML = itm.rarity;
+//         costEle.innerHTML = itm.cost;
+
+//         ele.appendChild(nameEle);
+//         ele.appendChild(typeEle);
+//         ele.appendChild(rarityEle);
+//         ele.appendChild(costEle);
+//         mine.appendChild(ele);
+//         // ele.style.backgroundColor = "red" <-- use instead for individual types
+//     })
+// };
+
+function random(){
+    let i = Math.floor(Math.random() * pokemon.length);
+    let result = pokemon[i];
+    msg.innerHTML = JSON.stringify(result.msg);
+    mine.innerHTML = JSON.stringify(result.name);
+
+    console.log(result)
+    
+}
+
+
+opp.addEventListener("click", ()=>{ // <-- Needs to be random
+    // msg.innerHTML = (message.Piplup.msg);
+    // loadMine();
+    random();
+
+});
+
+clb.addEventListener("click", ()=>{
+    clearBinder()
+})
